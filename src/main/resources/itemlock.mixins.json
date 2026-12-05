@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.itemlock.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerEntityMixin",
+    "ClientPlayerInteractionManagerMixin",
+    "CreativeInventoryScreenMixin",
+    "DrawContextMixin",
+    "HandledScreenMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

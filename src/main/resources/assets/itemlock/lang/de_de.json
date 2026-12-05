@@ -1,0 +1,17 @@
+{
+  "key.category.itemlock.main": "Item Lock",
+  "key.itemlock.open": "Item-Lock-Menü öffnen",
+  "itemlock.title": "Item Lock",
+  "itemlock.search": "Item suchen …",
+  "itemlock.all": "Alle Items (%s)",
+  "itemlock.locked": "Gesperrt (%s)",
+  "itemlock.empty": "Noch nichts gesperrt",
+  "itemlock.no_results": "Keine Treffer",
+  "itemlock.hint": "Klick: sperren / entsperren",
+  "itemlock.lock_hand": "Hand-Item sperren",
+  "itemlock.unlock_all": "Alle entsperren",
+  "itemlock.confirm": "Wirklich alle?",
+  "itemlock.done": "Speichern & Schließen",
+  "itemlock.save_failed": "Speichern fehlgeschlagen! Siehe Log.",
+  "itemlock.close_blocked": "Gesperrtes Item zuerst ins Inventar legen (kein Platz zum Ablegen)"
+}

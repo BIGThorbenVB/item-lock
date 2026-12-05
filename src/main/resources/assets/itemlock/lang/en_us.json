@@ -1,0 +1,17 @@
+{
+  "key.category.itemlock.main": "Item Lock",
+  "key.itemlock.open": "Open Item Lock menu",
+  "itemlock.title": "Item Lock",
+  "itemlock.search": "Search items …",
+  "itemlock.all": "All items (%s)",
+  "itemlock.locked": "Locked (%s)",
+  "itemlock.empty": "Nothing locked yet",
+  "itemlock.no_results": "No results",
+  "itemlock.hint": "Click: lock / unlock",
+  "itemlock.lock_hand": "Lock held item",
+  "itemlock.unlock_all": "Unlock all",
+  "itemlock.confirm": "Really all?",
+  "itemlock.done": "Save & close",
+  "itemlock.save_failed": "Saving failed! See log.",
+  "itemlock.close_blocked": "Put the locked item into your inventory first (no free space)"
+}

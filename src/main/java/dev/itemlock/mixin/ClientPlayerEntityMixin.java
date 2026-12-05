@@ -1,0 +1,20 @@
+package dev.itemlock.mixin;
+
+import dev.itemlock.Locks;
+import net.minecraft.client.network.ClientPlayerEntity;
+import net.minecraft.entity.player.PlayerEntity;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+
+/** Q und Strg+Q ohne geöffnetes Inventar. */
+@Mixin(ClientPlayerEntity.class)
+public abstract class ClientPlayerEntityMixin {
+    @Inject(method = "dropSelectedItem", at = @At("HEAD"), cancellable = true)
+    private void itemlock$blockDrop(boolean entireStack, CallbackInfoReturnable<Boolean> cir) {
+        if (Locks.isLocked(((PlayerEntity) (Object) this).getMainHandStack())) {
+            cir.setReturnValue(false);
+        }
+    }
+}
